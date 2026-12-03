@@ -12,6 +12,7 @@ from pathlib import Path
 
 # Assembled from setup and punchline so each beat can be checked on its
 # own; the joined joke must stay exactly 132 characters, one line.
+# Three escalating beats: commute, glass room, video-call through glass.
 SETUP = "I commute an hour for 'collaboration,' hide in a glass focus room "
 PUNCHLINE = "for privacy, then video-call the coworker waving through the wall."
 JOKE = SETUP + PUNCHLINE
